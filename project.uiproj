@@ -1,0 +1,6 @@
+{
+  "Name": "AI_Leave_Management",
+  "ProjectType": "Process",
+  "Description": "Basic Practice for AI Leave Management",
+  "MainFile": "Main.xaml"
+}
